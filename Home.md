@@ -22,5 +22,5 @@
 
 
 ##2. Manage the software defect process
-      2.In the current software industry it is impossible to eliminate software defects. As a lot of time and money is spent trying to minimize the number and impact of software defects it is imperative that the organisation involved implements a sufficient and detailed defect management process.
+2.In the current software industry it is impossible to eliminate software defects. As a lot of time and money is spent trying to minimize the number and impact of software defects it is imperative that the organisation involved implements a sufficient and detailed defect management process.
 
