@@ -9,6 +9,7 @@
 
 ##Topics 
 1.  Articulate the concept of quality in software
+  1.  
 2.  Manage the software defect process
 3.  Devise and implement unit tests
 4.  Develop appropriate functional tests
