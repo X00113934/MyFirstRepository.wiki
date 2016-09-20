@@ -32,3 +32,4 @@ In the current software industry it is impossible to eliminate software defects.
 - Closure (mark defect as closed)
 - Management Reporting (provide reports to appropriate person on a regular basis)
 
+##3.
