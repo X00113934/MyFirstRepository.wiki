@@ -8,6 +8,10 @@
 +20,40,40 to be changed.
 
 ##Topics 
-1.  
-2.  
-3.  
+1.  Articulate the concept of quality in software
+2.  Manage the software defect process
+3.  Devise and implement unit tests
+4.  Develop appropriate functional tests
+5.  Utilize tools to automate the source code management process
+6.  Develop software scalability testing model
+7.  Implement project management methods
