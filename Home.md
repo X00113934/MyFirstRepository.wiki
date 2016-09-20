@@ -9,7 +9,7 @@
 
 ##Topics 
 1.  Articulate the concept of quality in software
-  1.  
+  1.  it is very important for any business/s to keep its software up-to-date and working as smoothly as possible.
 2.  Manage the software defect process
 3.  Devise and implement unit tests
 4.  Develop appropriate functional tests
