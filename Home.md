@@ -23,4 +23,12 @@
 
 ##2. Manage the software defect process
 In the current software industry it is impossible to eliminate software defects. As a lot of time and money is spent trying to minimize the number and impact of software defects it is imperative that the organisation involved implements a sufficient and detailed defect management process.
+- Identification (discover a defect)
+- Catogorisation (confirm the defect)
+- Prioritisation (the severity of the impact on the user and the effort to fix)
+- Assignment (assign to a developer of technician to fix)
+- Resolution (developer fixes and restores)
+- Verification (development team or consumer confirms the fix)
+- Closure (mark defect as closed)
+- Management Reporting (provide reports to appropriate person on a regular basis)
 
